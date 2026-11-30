@@ -28,8 +28,13 @@ title: Импорт и экспорт компонентов
 function Profile() {
   return (
     <img
+<<<<<<< HEAD
       src="https://i.imgur.com/MK3eW3As.jpg"
       alt="Кэтрин Джонсон"
+=======
+      src="https://react.dev/images/docs/scientists/MK3eW3As.jpg"
+      alt="Katherine Johnson"
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     />
   );
 }
@@ -80,8 +85,13 @@ export default function App() {
 function Profile() {
   return (
     <img
+<<<<<<< HEAD
       src="https://i.imgur.com/QIrZWGIs.jpg"
       alt="Алан Л. Харт"
+=======
+      src="https://react.dev/images/docs/scientists/QIrZWGIs.jpg"
+      alt="Alan L. Hart"
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     />
   );
 }
@@ -118,7 +128,7 @@ img { margin: 0 10px 10px 0; height: 90px; }
 
 В некоторых случаях вы можете заметить, что при импорте в именах файлов опускается расширение `.js`, например:
 
-```js 
+```js
 import Gallery from './Gallery';
 ```
 
@@ -198,8 +208,13 @@ export default function App() {
 export function Profile() {
   return (
     <img
+<<<<<<< HEAD
       src="https://i.imgur.com/QIrZWGIs.jpg"
       alt="Алан Л. Харт"
+=======
+      src="https://react.dev/images/docs/scientists/QIrZWGIs.jpg"
+      alt="Alan L. Hart"
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     />
   );
 }
@@ -285,8 +300,13 @@ export default function App() {
 export function Profile() {
   return (
     <img
+<<<<<<< HEAD
       src="https://i.imgur.com/QIrZWGIs.jpg"
       alt="Алан Л. Харт"
+=======
+      src="https://react.dev/images/docs/scientists/QIrZWGIs.jpg"
+      alt="Alan L. Hart"
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     />
   );
 }
@@ -352,8 +372,13 @@ export default function Gallery() {
 export function Profile() {
   return (
     <img
+<<<<<<< HEAD
       src="https://i.imgur.com/QIrZWGIs.jpg"
       alt="Алан Л. Харт"
+=======
+      src="https://react.dev/images/docs/scientists/QIrZWGIs.jpg"
+      alt="Alan L. Hart"
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     />
   );
 }
@@ -402,8 +427,13 @@ export default function Gallery() {
 export default function Profile() {
   return (
     <img
+<<<<<<< HEAD
       src="https://i.imgur.com/QIrZWGIs.jpg"
       alt="Алан Л. Харт"
+=======
+      src="https://react.dev/images/docs/scientists/QIrZWGIs.jpg"
+      alt="Alan L. Hart"
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     />
   );
 }
