@@ -501,6 +501,13 @@
     overflow: auto;
   }
 
+  html.dark {
+    table td,
+    table th {
+      border-color: #343a46;
+    }
+  }
+
   summary::-webkit-details-marker {
     display: none;
   }
@@ -739,13 +746,6 @@ ol.mdx-illustration-block {
   to {
     width: 100%;
   }
-}
-
-.exit {
-  opacity: 0;
-  transition: opacity 500ms ease-out;
-  transition-delay: 1s;
-  pointer-events: none;
 }
 
 .uwu-visible {
